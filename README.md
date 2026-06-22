@@ -71,6 +71,7 @@ The benchmark results show that:
 This suggests that `VecDeque` overhead can be high for certain grid patterns, while `Vec` remains consistently efficient.
 
 **Conclusion:** Neither algorithm is consistently faster. Performance depends on the grid structure. Queue can be much faster on open grids, while Stack has a small advantage on grids with many small rooms. Both are correct and efficient.
+
 ---
 
 ## How to Run
